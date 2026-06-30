@@ -64,7 +64,7 @@ jobs:
 
     steps:
     - name: "Clone Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Determine Build Parameters"
       env:
@@ -140,7 +140,7 @@ jobs:
         password: ${{ secrets.ghcrpass }}
 
     - name: "Clone Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Prepare Docker Engine"
       uses: docker/setup-docker-action@v4
@@ -212,7 +212,7 @@ jobs:
         password: ${{ secrets.ghcrpass }}
 
     - name: "Clone Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Prepare Docker Engine"
       uses: docker/setup-docker-action@v4

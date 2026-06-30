@@ -18,7 +18,7 @@ jobs:
 
     steps:
     - name: "Fetch Sources"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - id: action
       name: "Run Action"
@@ -43,7 +43,7 @@ jobs:
 
     steps:
     - name: "Fetch Sources"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Create Test Data"
       continue-on-error: true
